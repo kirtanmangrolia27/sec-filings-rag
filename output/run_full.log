@@ -1,0 +1,68 @@
+AAPL: done (316 chunks, 28s)
+MSFT: done (426 chunks, 55s)
+AMZN: done (379 chunks, 78s)
+GOOGL: done (460 chunks, 100s)
+META: done (698 chunks, 120s)
+NVDA: done (450 chunks, 141s)
+WMT: done (486 chunks, 164s)
+COST: done (274 chunks, 183s)
+HD: done (441 chunks, 204s)
+LOW: done (407 chunks, 224s)
+TGT: done (319 chunks, 245s)
+KO: done (824 chunks, 268s)
+PEP: done (576 chunks, 290s)
+PG: done (421 chunks, 309s)
+JNJ: done (578 chunks, 329s)
+PFE: done (888 chunks, 350s)
+MRK: done (841 chunks, 371s)
+XOM: skipped (no 10-K for XOM)
+CVX: done (684 chunks, 402s)
+CAT: done (599 chunks, 423s)
+DE: done (618 chunks, 457s)
+BA: done (569 chunks, 490s)
+NKE: done (516 chunks, 524s)
+MCD: done (370 chunks, 550s)
+SBUX: done (500 chunks, 581s)
+DIS: done (562 chunks, 610s)
+NFLX: done (369 chunks, 637s)
+ORCL: done (559 chunks, 663s)
+CSCO: done (546 chunks, 692s)
+INTC: done (719 chunks, 720s)
+{
+  "closed_book": {
+    "questions": 86,
+    "accuracy": 0.0
+  },
+  "bm25": {
+    "questions": 86,
+    "accuracy": 0.407,
+    "retrieval_hit_rate": 0.488,
+    "accuracy_when_retrieved": 0.738
+  },
+  "dense": {
+    "questions": 86,
+    "accuracy": 0.64,
+    "retrieval_hit_rate": 0.849,
+    "accuracy_when_retrieved": 0.753
+  },
+  "hybrid": {
+    "questions": 86,
+    "accuracy": 0.581,
+    "retrieval_hit_rate": 0.767,
+    "accuracy_when_retrieved": 0.742
+  },
+  "hybrid_qe": {
+    "questions": 86,
+    "accuracy": 0.698,
+    "retrieval_hit_rate": 0.977,
+    "accuracy_when_retrieved": 0.714
+  },
+  "_meta": {
+    "companies": 29,
+    "skipped": [
+      "XOM"
+    ],
+    "top_k": 6,
+    "seconds": 720
+  }
+}

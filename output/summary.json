@@ -1,0 +1,38 @@
+{
+  "closed_book": {
+    "questions": 86,
+    "accuracy": 0.0
+  },
+  "bm25": {
+    "questions": 86,
+    "accuracy": 0.407,
+    "retrieval_hit_rate": 0.488,
+    "accuracy_when_retrieved": 0.738
+  },
+  "dense": {
+    "questions": 86,
+    "accuracy": 0.64,
+    "retrieval_hit_rate": 0.849,
+    "accuracy_when_retrieved": 0.753
+  },
+  "hybrid": {
+    "questions": 86,
+    "accuracy": 0.581,
+    "retrieval_hit_rate": 0.767,
+    "accuracy_when_retrieved": 0.742
+  },
+  "hybrid_qe": {
+    "questions": 86,
+    "accuracy": 0.698,
+    "retrieval_hit_rate": 0.977,
+    "accuracy_when_retrieved": 0.714
+  },
+  "_meta": {
+    "companies": 29,
+    "skipped": [
+      "XOM"
+    ],
+    "top_k": 6,
+    "seconds": 720
+  }
+}
