@@ -60,4 +60,14 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python run.py AAPL MSFT --modes=closed_book,hybrid_qe
 ```
 
+With Docker (Ollama stays on the host):
+
+```bash
+docker build -t sec-filings-rag .
+docker run --rm sec-filings-rag python -m pytest -q
+docker run --rm --add-host=host.docker.internal:host-gateway sec-filings-rag
+```
+
+CI runs the tests on Linux and inside the Docker image on every push.
+
 Outputs: `output/summary.json` and `output/results.csv` (every question, answer and score).

@@ -1,3 +1,4 @@
+import os
 """Chunking, BM25, dense embeddings (Ollama) and reciprocal rank fusion."""
 import math
 import re
@@ -6,7 +7,7 @@ from collections import Counter
 import numpy as np
 import requests
 
-OLLAMA = "http://localhost:11434"
+OLLAMA = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 EMBED_MODEL = "nomic-embed-text"
 TOKEN = re.compile(r"[a-z0-9]+(?:[.,][0-9]+)*")
 
