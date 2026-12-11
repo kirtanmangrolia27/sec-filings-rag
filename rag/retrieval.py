@@ -1,5 +1,5 @@
-import os
 """Chunking, BM25, dense embeddings (Ollama) and reciprocal rank fusion."""
+import os
 import math
 import re
 from collections import Counter
